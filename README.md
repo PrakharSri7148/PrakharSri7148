@@ -4,9 +4,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Engineer;AI+%26+Automation+Builder;Designing+Scalable+Systems;Building+Real+World+Products" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=PrakharSri7148&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+</p> -->
 
 ---
 
