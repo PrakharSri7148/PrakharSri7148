@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Prakhar Srivastava</h1>
+<h1 align="center">Hi 👋, I'm Prakhar </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Engineer;AI+%26+Automation+Builder;Designing+Scalable+Systems;Building+Real+World+Products" />
